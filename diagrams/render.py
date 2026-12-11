@@ -230,37 +230,57 @@ def scatter():
     return save(im, 'price_scatter')
 
 
-def c4_containers():
-    im,d=canvas(835)
-    d.rectangle((230,148,1670,786),outline='#333333',width=4)
-    txt(d,(249,179),'Система анализа цен DDR5',32,True,anchor='lm')
-    box(d,(273,235,720,402),'Пакетное приложение',('Приём, признаки, прогноз, KPI',),'[Python, scikit-learn]',size=32)
-    box(d,(816,235,1175,402),'Панель',('Фильтры и графики',),'[Streamlit]',size=32)
-    box(d,(1276,235,1626,402),'API',('Прогнозы и показатели',),'[FastAPI]',size=32)
-    box(d,(252,574,618,722),'Архив',('Снимки и суточные порции',),'[JSON, CSV]',size=29)
-    box(d,(646,574,1015,722),'Артефакты модели',('Версии и метрики',),'[MLflow, файлы]',size=29)
-    box(d,(1070,574,1611,722),'История и витрина',('Цены, прогнозы, KPI',),'[SQLite]',size=31)
-    box(d,(288,14,710,115),'Оператор',('[Пользователь]',),size=32)
-    box(d,(865,14,1329,115),'Покупатель / закупщик',('[Пользователь]',),size=32)
-    box(d,(8,254,197,350),'PCstonks',('[Источник]',),size=28)
-    arrow(d,[(683,118),(683,229)])
-    txt(d,(692,188),'CLI',29,anchor='lm')
-    arrow(d,[(995,118),(995,229)])
-    txt(d,(1010,186),'HTTP',29,anchor='lm')
-    arrow(d,[(203,299),(268,299)])
-    txt(d,(151,380),'HTTPS / JSON',27)
-    arrow(d,[(400,406),(400,569)])
-    txt(d,(415,495),'Файлы',28,anchor='lm')
-    arrow(d,[(630,406),(630,481),(785,481),(785,570)])
-    txt(d,(799,525),'Файлы модели',28,anchor='lm')
-    arrow(d,[(684,407),(684,430),(1112,430),(1112,569)])
-    txt(d,(874,450),'SQL, запись',28)
-    arrow(d,[(1180,320),(1270,320)])
-    txt(d,(1226,284),'HTTP',26)
-    txt(d,(1226,348),'JSON',26)
-    arrow(d,[(1438,407),(1438,569)])
-    txt(d,(1451,490),'SQL, чтение',28,anchor='lm')
-    return save(im,'c4_containers')
+def c4_containers():im, d = canvas(790)
+    d.rectangle((240, 150, 1665, 755), outline='#333333', width=4)
+    txt(d, (260, 183), 'Система анализа цен DDR5', 33, True, anchor='lm')
+    box(d, (270, 250, 830, 420), 'Пакетное приложение',
+        ('Приём, проверки, признаки, прогноз',), '[Python, scikit-learn]', size=32)
+    box(d, (1070, 250, 1620, 420), 'HTTP-приложение',
+        ('Панель HTML и методы JSON',), '[FastAPI, Uvicorn]', size=32)
+    box(d, (270, 584, 820, 715), 'Снимки и артефакты',
+        ('CSV, JSON, joblib',), '[Файловая система]', size=30)
+    box(d, (1020, 584, 1615, 715), 'Витрина и реестр',
+        ('Наблюдения, прогнозы, порции',), '[SQLite]', size=30)
+    box(d, (280, 18, 820, 117), 'Оператор', (), '[Пользователь]', size=31)
+    box(d, (1070, 18, 1620, 117), 'Покупатель / закупщик', (), '[Пользователь]', size=31)
+    box(d, (12, 275, 217, 390), 'PCstonks', (), '[Источник]', size=27)
+    arrow(d, [(550,121), (550,244)])
+    txt(d, (563,205), 'CLI', 28, anchor='lm')
+    arrow(d, [(1350,121), (1350,244)])
+    txt(d, (1363,205), 'HTTP', 28, anchor='lm')
+    arrow(d, [(224,330), (265,330)])
+    arrow(d, [(550,425), (550,578)])
+    txt(d, (565,510), 'Файлы', 27, anchor='lm')
+    arrow(d, [(790,425), (790,480), (1100,480), (1100,578)])
+    txt(d, (945,505), 'SQL, запись', 27)
+    arrow(d, [(1420,425), (1420,578)])
+    txt(d, (1434,505), 'SQL, чтение', 27, anchor='lm')
+    return save(im, 'c4_containers')
+
+
+def deployment():
+    im, d = canvas(753)
+    d.rectangle((35, 18, 1664, 713), outline='#333333', width=4)
+    txt(d, (62, 54), '«device» Рабочая станция пилота', 33, True, anchor='lm')
+    box(d, (85, 100, 740, 241), 'Оператор и терминал',
+        ('Запуск обработки CSV',), '«execution environment»', size=30)
+    box(d, (947, 100, 1610, 241), 'Веб-браузер',
+        ('Панель и запросы API',), '«execution environment»', size=30)
+    box(d, (85, 344, 740, 485), 'Процесс Python 3.12',
+        ('ram_pipeline.service',), '«execution environment»', size=30)
+    box(d, (947, 344, 1610, 485), 'Процесс Uvicorn',
+        ('ram_pipeline.api',), '«execution environment»', size=30)
+    box(d, (480, 586, 1220, 678), 'vitrina.sqlite',
+        (), '«artifact»', size=32)
+    arrow(d, [(413,247), (413,337)])
+    txt(d, (425,294), 'CLI', 28, anchor='lm')
+    arrow(d, [(1280,247), (1280,337)])
+    txt(d, (1295,294), 'HTTP 127.0.0.1:8000', 28, anchor='lm')
+    arrow(d, [(413,493), (413,628), (473,628)])
+    arrow(d, [(1280,493), (1280,628), (1227,628)])
+    txt(d, (395,550), 'Чтение и запись', 28, anchor='rm')
+    txt(d, (1296,550), 'Чтение', 28, anchor='lm')
+    return save(im, 'uml_deployment')
 
 
 def activity():
@@ -305,5 +325,5 @@ def activity():
 
 if __name__ == "__main__":
     for figure in (lifecycle, structure, histogram, scatter, context, c4_containers,
-                   use_cases, sequence, activity):
+                   use_cases, sequence, activity, deployment):
         print(figure())

@@ -1,0 +1,4 @@
+-r requirements-figures.txt
+fastapi==0.115.14
+uvicorn==0.34.3
+httpx==0.28.1

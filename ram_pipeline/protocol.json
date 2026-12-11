@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "bootstrap_repeats": 2000,
+  "acceptance": {"mae_rub": 1500, "relative_mae_improvement": 0.05, "max_rmse_ratio": 1.0},
+  "monitoring": {"psi_warn": 0.25, "missing_cl_warn": 0.10, "minimum_labels": 30, "coverage_warn": 0.10, "relative_mae_degradation": 0.10, "window_days": 14},
+  "psi_fields": ["current_price_rub", "last3_mean_rub", "total_capacity_gb", "log_price_sd_30d"]
+}

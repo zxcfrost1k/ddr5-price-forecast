@@ -1,0 +1,343 @@
+{
+  "runs": [
+    {
+      "status": "accepted",
+      "file": "batch_01.csv",
+      "version": "baseline",
+      "rows": 715,
+      "quality": {
+        "sha256": "6fdbd8cdf9aab4ac26a72f3abb2a473ce5c77c2eb955dc6bea10bee3f02330a6",
+        "read": 715,
+        "accepted": 715,
+        "invalid": 0,
+        "linked_to_invalid": 0,
+        "duplicates": 0,
+        "conflicting": 0,
+        "price_warnings": 291
+      },
+      "missing_cl": 0.005594405594405594,
+      "median_price": 45999.0,
+      "median_forecast": 45999.0,
+      "candidate_median_change": -2.2149212412750696,
+      "candidate_drop_share": 0.0,
+      "published_drop_share": 0.0,
+      "segment_change_pct": {
+        "16": 0.0,
+        "32": 0.0,
+        "48": 0.0,
+        "64": 0.0,
+        "96": 0.0
+      },
+      "invalid_fraction": 0.0,
+      "psi": {
+        "current_price_rub": 4.4737193076593575,
+        "last3_mean_rub": 4.497248155793476,
+        "total_capacity_gb": 0.008569237405312437,
+        "log_price_sd_30d": 0.16660738258569135
+      },
+      "windows": [
+        {
+          "available": 35,
+          "due": 195,
+          "coverage": 0.1794871794871795,
+          "model": {
+            "mae": 2557.1428571428573,
+            "rmse": 3175.4864644199456,
+            "mape": 4.760747551072725
+          },
+          "baseline": {
+            "mae": 2557.1428571428573,
+            "rmse": 3175.4864644199456,
+            "mape": 4.760747551072725
+          }
+        },
+        {
+          "available": 22,
+          "due": 152,
+          "coverage": 0.14473684210526316,
+          "model": {
+            "mae": 3481.818181818182,
+            "rmse": 4054.851191081885,
+            "mape": 6.6404724369912005
+          },
+          "baseline": {
+            "mae": 3481.818181818182,
+            "rmse": 4054.851191081885,
+            "mape": 6.6404724369912005
+          }
+        }
+      ],
+      "alerts": [
+        "PSI current_price_rub 4.474",
+        "PSI last3_mean_rub 4.497",
+        "Публикуется базовое правило. Прогноз kNN доступен в режиме наблюдения"
+      ],
+      "seconds": 0.42826091700044344
+    },
+    {
+      "status": "accepted",
+      "file": "batch_02.csv",
+      "version": "baseline",
+      "rows": 708,
+      "quality": {
+        "sha256": "44db96d897b304ea9f18fcf6e52d2d09bf54eaf09fb3e94de88741b3a0ba9d2b",
+        "read": 708,
+        "accepted": 708,
+        "invalid": 0,
+        "linked_to_invalid": 0,
+        "duplicates": 0,
+        "conflicting": 0,
+        "price_warnings": 357
+      },
+      "missing_cl": 0.02824858757062147,
+      "median_price": 51399.0,
+      "median_forecast": 51399.0,
+      "candidate_median_change": -1.7550150439541112,
+      "candidate_drop_share": 0.0,
+      "published_drop_share": 0.0,
+      "segment_change_pct": {
+        "16": 0.0,
+        "32": 0.0,
+        "48": 0.0,
+        "64": 0.0,
+        "96": 0.0
+      },
+      "invalid_fraction": 0.0,
+      "psi": {
+        "current_price_rub": 4.332187618261917,
+        "last3_mean_rub": 4.351885207974979,
+        "total_capacity_gb": 0.04489186512417589,
+        "log_price_sd_30d": 0.3294023958933004
+      },
+      "windows": [
+        {
+          "available": 34,
+          "due": 137,
+          "coverage": 0.24817518248175183,
+          "model": {
+            "mae": 3173.529411764706,
+            "rmse": 3758.4806066532037,
+            "mape": 5.355368539075695
+          },
+          "baseline": {
+            "mae": 3173.529411764706,
+            "rmse": 3758.4806066532037,
+            "mape": 5.355368539075695
+          }
+        },
+        {
+          "available": 21,
+          "due": 104,
+          "coverage": 0.20192307692307693,
+          "model": {
+            "mae": 3614.285714285714,
+            "rmse": 4283.5788330609275,
+            "mape": 5.690237629854213
+          },
+          "baseline": {
+            "mae": 3614.285714285714,
+            "rmse": 4283.5788330609275,
+            "mape": 5.690237629854213
+          }
+        }
+      ],
+      "alerts": [
+        "PSI current_price_rub 4.332",
+        "PSI last3_mean_rub 4.352",
+        "PSI log_price_sd_30d 0.329",
+        "Публикуется базовое правило. Прогноз kNN доступен в режиме наблюдения"
+      ],
+      "seconds": 0.40222875000108615
+    },
+    {
+      "status": "accepted",
+      "file": "batch_03.csv",
+      "version": "baseline",
+      "rows": 719,
+      "quality": {
+        "sha256": "3bc3b6ddf2bac4f47483117723c3d9efc236685b13fd1200683b3a0550e925bd",
+        "read": 719,
+        "accepted": 719,
+        "invalid": 0,
+        "linked_to_invalid": 0,
+        "duplicates": 0,
+        "conflicting": 0,
+        "price_warnings": 396
+      },
+      "missing_cl": 0.02364394993045897,
+      "median_price": 52999.0,
+      "median_forecast": 52999.0,
+      "candidate_median_change": -1.0547456319325077,
+      "candidate_drop_share": 0.0,
+      "published_drop_share": 0.0,
+      "segment_change_pct": {
+        "16": 0.0,
+        "32": 0.0,
+        "48": 0.0,
+        "64": 0.0,
+        "96": 0.0
+      },
+      "invalid_fraction": 0.0,
+      "psi": {
+        "current_price_rub": 4.707150020351222,
+        "last3_mean_rub": 4.642595695082489,
+        "total_capacity_gb": 0.031049461109360178,
+        "log_price_sd_30d": 0.10266335985589709
+      },
+      "windows": [
+        {
+          "available": 10,
+          "due": 112,
+          "coverage": 0.08928571428571429,
+          "model": {
+            "mae": 2960.0,
+            "rmse": 3816.5429383147257,
+            "mape": 4.370037372424729
+          },
+          "baseline": {
+            "mae": 2960.0,
+            "rmse": 3816.5429383147257,
+            "mape": 4.370037372424729
+          }
+        },
+        {
+          "available": 7,
+          "due": 82,
+          "coverage": 0.08536585365853659,
+          "model": {
+            "mae": 3528.5714285714284,
+            "rmse": 3965.3859477087112,
+            "mape": 4.1402093636109045
+          },
+          "baseline": {
+            "mae": 3528.5714285714284,
+            "rmse": 3965.3859477087112,
+            "mape": 4.1402093636109045
+          }
+        }
+      ],
+      "alerts": [
+        "PSI current_price_rub 4.707",
+        "PSI last3_mean_rub 4.643",
+        "Низкое покрытие недельными метками",
+        "Публикуется базовое правило. Прогноз kNN доступен в режиме наблюдения"
+      ],
+      "seconds": 0.4475564589993155
+    },
+    {
+      "status": "accepted",
+      "file": "batch_04.csv",
+      "version": "baseline",
+      "rows": 707,
+      "quality": {
+        "sha256": "128efb3421fb5f3eaa1667c03084fddde69dacc6cdcf96eee13d4f6a43063e4f",
+        "read": 707,
+        "accepted": 707,
+        "invalid": 0,
+        "linked_to_invalid": 0,
+        "duplicates": 0,
+        "conflicting": 0,
+        "price_warnings": 510
+      },
+      "missing_cl": 0.007072135785007072,
+      "median_price": 59999.0,
+      "median_forecast": 59999.0,
+      "candidate_median_change": -1.1430720405965045,
+      "candidate_drop_share": 0.0,
+      "published_drop_share": 0.0,
+      "segment_change_pct": {
+        "16": 0.0,
+        "32": 0.0,
+        "48": 0.0,
+        "64": 0.0,
+        "96": 0.0
+      },
+      "invalid_fraction": 0.0,
+      "psi": {
+        "current_price_rub": 5.5442441233945745,
+        "last3_mean_rub": 5.437846947942825,
+        "total_capacity_gb": 0.024692950331597956,
+        "log_price_sd_30d": 0.29113958943550305
+      },
+      "windows": [
+        {
+          "available": 14,
+          "due": 128,
+          "coverage": 0.109375,
+          "model": {
+            "mae": 2650.0,
+            "rmse": 3736.4039243254047,
+            "mape": 3.671268405368115
+          },
+          "baseline": {
+            "mae": 2650.0,
+            "rmse": 3736.4039243254047,
+            "mape": 3.671268405368115
+          }
+        },
+        {
+          "available": 27,
+          "due": 136,
+          "coverage": 0.19852941176470587,
+          "model": {
+            "mae": 3818.5185185185187,
+            "rmse": 6898.121053886636,
+            "mape": 5.569973537747553
+          },
+          "baseline": {
+            "mae": 3818.5185185185187,
+            "rmse": 6898.121053886636,
+            "mape": 5.569973537747553
+          }
+        }
+      ],
+      "alerts": [
+        "PSI current_price_rub 5.544",
+        "PSI last3_mean_rub 5.438",
+        "PSI log_price_sd_30d 0.291",
+        "Публикуется базовое правило. Прогноз kNN доступен в режиме наблюдения"
+      ],
+      "seconds": 0.45898370900249574
+    }
+  ],
+  "duplicate": "duplicate",
+  "rejected": "Недопустимые или повторные строки: {'sha256': '778573151105208866e18e13301f4847924ed3654ceabface92116d771462878', 'read': 6, 'accepted': 1, 'invalid': 5, 'linked_to_invalid': 0, 'duplicates': 0, 'conflicting': 0, 'price_warnings': 0}",
+  "forecasts": 2849,
+  "api": {
+    "tests": 5,
+    "median_ms": 0.4550414996629115,
+    "p95_ms": 0.5737499996030238
+  },
+  "retrain": {
+    "status": "skipped",
+    "reason": "Два окна деградации не зафиксированы"
+  },
+  "candidate": {
+    "status": "evaluated",
+    "version": "knn-2026-11-17",
+    "train": 733,
+    "validation": 128,
+    "start": "2026-07-27",
+    "candidate": {
+      "mae": 2218.3787586048666,
+      "rmse": 3687.5114920520546,
+      "mape": 3.689002863982865
+    },
+    "baseline": {
+      "mae": 2728.125,
+      "rmse": 4211.591148247892,
+      "mape": 4.436210861571166
+    },
+    "current": {
+      "mae": 2728.125,
+      "rmse": 4211.591148247892,
+      "mape": 4.436210861571166
+    },
+    "passes": false,
+    "activated": false
+  },
+  "rollback": {
+    "status": "rolled_back",
+    "version": "baseline"
+  }
+}

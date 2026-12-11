@@ -69,3 +69,36 @@ python scripts/verify_pipeline.py
 ```
 
 Проверка дважды формирует матрицу для каждого файла, сверяет обработку порциями с обработкой полного архива, а затем дважды выпускает прогнозы первой порции. Результаты и SHA-256 записываются в `reports/pipeline_verification.json`. Для пересборки графиков установите `requirements-figures.txt` и запустите `python diagrams/render_experiments.py`.
+
+## Итоговая проверка и запуск прототипа
+
+Используйте Python 3.12. Из корня репозитория выполните:
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-service.txt
+python -m ram_pipeline.evaluation
+python -m scripts.verify_service
+```
+
+[Результаты оценки](reports/final/evaluation.json) содержат метрики отложенного периода, бутстрэп-интервалы, срезы и результаты четырёх последующих порций. [Отчёт прогона витрины](reports/final/service.json) содержит результаты проверок API, повторной подачи файла, отклонения испорченной порции, проверки переобучения и отката.
+
+Для просмотра панели подготовьте отдельную SQLite-витрину и подайте порции по порядку:
+
+```sh
+python -m ram_pipeline.service --db ./vitrina.sqlite init
+for batch in data/incoming/batch_*.csv; do
+  python -m ram_pipeline.service --db ./vitrina.sqlite update "$batch"
+done
+RAM_VITRINA_DB=./vitrina.sqlite python -m uvicorn ram_pipeline.api:app
+```
+
+Панель доступна на [127.0.0.1:8000](http://127.0.0.1:8000/). [Описание HTTP API](http://127.0.0.1:8000/docs) включает маршруты `/health`, `/metrics` и `/prediction/{model_id}`. Рабочий выпуск использует текущую цену. Прогноз kNN рассчитывается для сравнения и хранится вместе с результатом выпуска.
+
+```sh
+python -m ram_pipeline.service --db ./vitrina.sqlite retrain --artifacts ./versions --evaluate-only
+python -m ram_pipeline.service --db ./vitrina.sqlite rollback
+```
+
+Проверочный режим рассчитывает кандидата без переключения. Откат меняет активную версию для последующих выпусков и сохраняет историю прежних расчётов.
